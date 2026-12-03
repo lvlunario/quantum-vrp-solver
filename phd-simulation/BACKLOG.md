@@ -1,3 +1,6 @@
+## December 3 recovery and catalog-migration design
+November 30–December 2 recorded incomplete; November 28–29 remain rest. Completed the deferred eight-route design as current December 3 work: preserve legacy records, separate byte identity from claim-specific evidence checks, and keep MF06/MF08 prospective. Added bounded failure-control acceptance criteria and a stop point before returning to classical baseline interfaces. No new experiments or tests executed; migration remains PLANNED/UNEXECUTED. See docs/fault-catalog-migration-design-v1.md and docs/gap-2026-11-30-to-12-02.md. Next: read-only resolver and synthetic byte-failure controls, no migration or scientific callbacks.
+
 ## November 27 manuscript synthesis and weekly review
 Educational unsubmitted manuscript v0.6 adds P01/P02 derivations, scoped detector and evidence-status boundaries, and a five-row historical evidence table. Two stale unexecuted-search statements were corrected; October 19 procedural acceptance remains NOT MET. No new numerical experiment or environment preflight ran. November 5 remains the latest retained blocked preflight observation; MF06/MF08 and M01–M12 remain unexecuted. See papers/01-verification-protocol.md and docs/weekly-review-2026-11-27.md. Next: November 30 bounded catalog-migration design; November 28–29 rest.
 
