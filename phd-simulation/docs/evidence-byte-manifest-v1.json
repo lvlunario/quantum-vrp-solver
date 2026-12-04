@@ -1,0 +1,10 @@
+{
+  "source_commit": "1fdd96ff4fbd3652b43f5361944fc87255bb7897",
+  "max_bytes": 1048576,
+  "files": {
+    "results/2026-11-11-application-metrics.json": "f8c0083d19116ecb3adc5acaff5d4a1fbc65c7bc",
+    "results/2026-11-18-p01-monotonicity.json": "16b6ddd0f9a66bc407a2c455459d3dad57145b4e",
+    "results/2026-11-19-auxiliary-nonmonotonicity.json": "055d43ca0bc12a36b90405976d41823a6584d2f6",
+    "results/2026-11-24-p02-permutation.json": "8e1b92c3c932d2afba66f3921686e4a619fddf55"
+  }
+}

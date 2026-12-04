@@ -1,0 +1,154 @@
+{
+  "story_date": "2026-12-04",
+  "status": "BYTE_IDENTITY_CHECKS_ONLY",
+  "executed_at_utc": "2026-12-04T11:14:45.592375+00:00",
+  "python": "3.12.16",
+  "command": "python3 phd-simulation/src/verify_evidence_byte_resolver.py",
+  "source_commit": "1fdd96ff4fbd3652b43f5361944fc87255bb7897",
+  "source_sha256": {
+    "docs/evidence-byte-manifest-v1.json": "2a90a9875b55937cc976db90c1b511f5220e43c424cb6d9b9d0fa394433eb6ba",
+    "src/verify_evidence_byte_resolver.py": "c04b9f0595237b3806fd0f8e3207fca6c58535689288fa527d99dd3a006f96d0",
+    "src/evidence_byte_resolver.py": "c6abc325bb79ebb8ae4d083c553449767321fc99673b399a3295120862db7612"
+  },
+  "data": "Four retained synthetic-development JSON files; deterministic synthetic byte fixtures embedded in verifier.",
+  "summary": {
+    "checks_passed": 15,
+    "retained_files_verified": 4,
+    "scientific_claims_verified": 0,
+    "catalog_migrations": 0
+  },
+  "retained_files": [
+    {
+      "path": "results/2026-11-11-application-metrics.json",
+      "status": "BYTES_VERIFIED",
+      "git_blob": "f8c0083d19116ecb3adc5acaff5d4a1fbc65c7bc",
+      "sha256": "665b147beb40b7b4847abcc750b6138596e8479b691c5f86eed3c491f154b77e",
+      "byte_count": 24189
+    },
+    {
+      "path": "results/2026-11-18-p01-monotonicity.json",
+      "status": "BYTES_VERIFIED",
+      "git_blob": "16b6ddd0f9a66bc407a2c455459d3dad57145b4e",
+      "sha256": "2ccbef5c9c286c1ca9533896dc91a21ad0f9364f44e16830be75ab755ada7f62",
+      "byte_count": 13409
+    },
+    {
+      "path": "results/2026-11-19-auxiliary-nonmonotonicity.json",
+      "status": "BYTES_VERIFIED",
+      "git_blob": "055d43ca0bc12a36b90405976d41823a6584d2f6",
+      "sha256": "f448b6f90d7ba202a835ba2e7add3931ad02a7789c11278f0242d8aa653eccfe",
+      "byte_count": 114185
+    },
+    {
+      "path": "results/2026-11-24-p02-permutation.json",
+      "status": "BYTES_VERIFIED",
+      "git_blob": "8e1b92c3c932d2afba66f3921686e4a619fddf55",
+      "sha256": "d7f4976f18792eb6058ea1f2a99e399e4c4ffdaa52060b102eb755857a634b06",
+      "byte_count": 37126
+    }
+  ],
+  "checks": [
+    {
+      "name": "results/2026-11-11-application-metrics.json",
+      "expected": "BYTES_VERIFIED",
+      "observed": "BYTES_VERIFIED",
+      "passed": true
+    },
+    {
+      "name": "results/2026-11-18-p01-monotonicity.json",
+      "expected": "BYTES_VERIFIED",
+      "observed": "BYTES_VERIFIED",
+      "passed": true
+    },
+    {
+      "name": "results/2026-11-19-auxiliary-nonmonotonicity.json",
+      "expected": "BYTES_VERIFIED",
+      "observed": "BYTES_VERIFIED",
+      "passed": true
+    },
+    {
+      "name": "results/2026-11-24-p02-permutation.json",
+      "expected": "BYTES_VERIFIED",
+      "observed": "BYTES_VERIFIED",
+      "passed": true
+    },
+    {
+      "name": "unchanged_synthetic",
+      "expected": "BYTES_VERIFIED",
+      "observed": "BYTES_VERIFIED",
+      "passed": true
+    },
+    {
+      "name": "changed_bytes",
+      "expected": "DIGEST_MISMATCH",
+      "observed": "DIGEST_MISMATCH",
+      "passed": true
+    },
+    {
+      "name": "invalid_utf8",
+      "expected": "INVALID_JSON",
+      "observed": "INVALID_JSON",
+      "passed": true
+    },
+    {
+      "name": "duplicate_keys",
+      "expected": "INVALID_JSON",
+      "observed": "INVALID_JSON",
+      "passed": true
+    },
+    {
+      "name": "nan",
+      "expected": "INVALID_JSON",
+      "observed": "INVALID_JSON",
+      "passed": true
+    },
+    {
+      "name": "overflow_float",
+      "expected": "INVALID_JSON",
+      "observed": "INVALID_JSON",
+      "passed": true
+    },
+    {
+      "name": "not_object",
+      "expected": "INVALID_DOCUMENT",
+      "observed": "INVALID_DOCUMENT",
+      "passed": true
+    },
+    {
+      "name": "size_bound",
+      "expected": "TOO_LARGE",
+      "observed": "TOO_LARGE",
+      "passed": true
+    },
+    {
+      "name": "missing",
+      "expected": "MISSING_REFERENCE",
+      "observed": "MISSING_REFERENCE",
+      "passed": true
+    },
+    {
+      "name": "traversal",
+      "expected": "PATH_NOT_ALLOWED",
+      "observed": "PATH_NOT_ALLOWED",
+      "passed": true
+    },
+    {
+      "name": "symlink",
+      "expected": "SYMLINK_REJECTED",
+      "observed": "SYMLINK_REJECTED",
+      "passed": true
+    }
+  ],
+  "resource_counters": {
+    "protocol_mutants": 0,
+    "sdk_statevectors": 0,
+    "search_evaluations": 0,
+    "shots": 0,
+    "hardware_jobs": 0,
+    "pilot_baseline_reserved": false
+  },
+  "limitations": [
+    "Trusted manifest required; no adversarial concurrent-filesystem protection.",
+    "No semantic witness verification, migration, scientific callback or current SDK preflight."
+  ]
+}

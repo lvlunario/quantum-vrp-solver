@@ -4,7 +4,7 @@
   "end_date": "2027-09-21",
   "simulation_timezone": "Europe/Oslo",
   "delivery_timezone": "Asia/Manila",
-  "last_completed_date": "2026-12-03",
+  "last_completed_date": "2026-12-04",
   "completed_dates": [
     "2026-09-22",
     "2026-09-23",
@@ -40,10 +40,11 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
   ],
   "phase": "onboarding and independent verification",
-  "next_task": "December 4: inspect retained witness field layouts and implement only a read-only evidence-byte resolver with bounded synthetic missing/changed-byte controls. Do not migrate the catalog or execute scientific callbacks. Friday synthesis: transition from bounded evidence tooling toward a solver-neutral classical baseline interface.",
+  "next_task": "December 7: define a solver-neutral classical result contract on the existing three-load fixture: original decision/objective, physical feasibility, termination reason, work counters and timing scope. Pause catalog migration for missing witnesses; do not run quantum callbacks. December 5–6 rest.",
   "simulated_deadlines": [
     "2027-02-26",
     "2027-06-25",
@@ -69,7 +70,7 @@
   ],
   "catchup_created_date": "2026-09-27",
   "catchup_reason": "Explicit user request to run the entire missed workweek; all new execution occurred on September 27.",
-  "latest_evidence": "results/2026-11-26-fault-record-schema.json",
+  "latest_evidence": "results/2026-12-04-evidence-byte-resolver.json",
   "publication_recovered_dates": [
     "2026-09-30"
   ],
@@ -368,11 +369,11 @@
     "search_evaluations": 0,
     "pilot_baseline_reserved": false
   },
-  "latest_artifact": "docs/fault-catalog-migration-design-v1.md",
+  "latest_artifact": "docs/evidence-byte-resolver.md",
   "weekly_review": {
-    "date": "2026-11-27",
-    "path": "docs/weekly-review-2026-11-27.md",
-    "status": "WRITING_AND_RETAINED_EVIDENCE_RECONCILIATION_NO_NEW_EXPERIMENT",
+    "date": "2026-12-04",
+    "path": "docs/evidence-byte-resolver.md",
+    "status": "PAUSE_MIGRATION_FOR_MISSING_WITNESSES_TRANSITION_TO_CLASSICAL_CONTRACT",
     "latest_preflight_observation_date": "2026-11-05"
   },
   "catalog_migration_design": {
@@ -382,5 +383,16 @@
     "source_commit": "1fdd96ff4fbd3652b43f5361944fc87255bb7897",
     "routes_designed": 8,
     "production_catalog_migrated": false
+  },
+  "evidence_byte_resolver": {
+    "date": "2026-12-04",
+    "implementation": "src/evidence_byte_resolver.py",
+    "verification": "src/verify_evidence_byte_resolver.py",
+    "result": "results/2026-12-04-evidence-byte-resolver.json",
+    "checks_passed": 15,
+    "retained_files_verified": 4,
+    "scientific_claims_verified": 0,
+    "catalog_migrations": 0,
+    "status": "BYTE_IDENTITY_CHECKS_ONLY"
   }
 }
