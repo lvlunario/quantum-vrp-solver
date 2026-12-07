@@ -1,3 +1,6 @@
+## December 7 classical result contract
+Defined original-space candidate/incumbent scoring, separate termination and optimality status, exhaustive-certificate requirements, named work counters and timing scopes. Eight acceptance scenarios and a bounded enumeration/greedy implementation handoff are PLANNED/UNEXECUTED. No new tests or numerical experiments ran. Catalog migration remains paused for missing witnesses; quantum pilot remains blocked. See docs/classical-result-contract-v1.md. Next: December 8 bounded classical adapters and retained failure controls.
+
 ## December 4 read-only evidence resolver and weekly decision
 Fifteen executed checks passed: four retained files matched frozen Git identities, plus eleven synthetic/parser/path controls. The resolver records SHA-256 and rejects changed/missing bytes, unsafe paths, duplicate keys and nonfinite JSON. Witness inspection found missing original inputs in P01 negative controls and missing original decisions in individual P02 control objects; stronger semantic migration remains unexecuted and paused. No scientific claims verified or catalog migration performed. See docs/evidence-byte-resolver.md and results/2026-12-04-evidence-byte-resolver.json. Next: December 7 solver-neutral classical result contract; December 5–6 rest.
 
@@ -71,7 +74,7 @@ Direct full-text extraction completed for the original Quito ICST study, the Qui
 | R05 | Read original QAOA paper beyond abstract | Done (foundational source only) | docs/qaoa-reading-notes.md; equation-grounded conventions and limitations |
 | R06 | Literature map of quantum testing | In progress | Direct full-text extraction for Quito and QDiff plus a frozen 12-mutant prospective routing table; docs/quantum-testing-literature-map.md and docs/oracle-assumptions-and-mutant-plan.md. Citation chaining and novelty comparison remain open. |
 | R07 | Fault catalog and metamorphic tests | Protocol frozen; execution planned | docs/oracle-assumptions-and-mutant-plan.md and docs/mutation-pilot-protocol-v1.md; all 12 mutants remain UNEXECUTED |
-| R08 | Benchmark protocol and classical solvers | Planned | Fair budget and held-out instance plan |
+| R08 | Benchmark protocol and classical solvers | Interface design in progress | docs/classical-result-contract-v1.md; adapters, fair budget and held-out instance plan remain planned |
 | R09 | Paper A complete educational draft | In progress | v0.6 adds physical-property derivations and scoped evidence synthesis; historical search-status contradictions corrected; broader review still open |
 | R10 | First-year review | Planned | Report, slides and year-two decision |
 

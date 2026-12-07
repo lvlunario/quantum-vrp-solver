@@ -4,7 +4,7 @@
   "end_date": "2027-09-21",
   "simulation_timezone": "Europe/Oslo",
   "delivery_timezone": "Asia/Manila",
-  "last_completed_date": "2026-12-04",
+  "last_completed_date": "2026-12-07",
   "completed_dates": [
     "2026-09-22",
     "2026-09-23",
@@ -41,10 +41,11 @@
     "2026-11-26",
     "2026-11-27",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-07"
   ],
   "phase": "onboarding and independent verification",
-  "next_task": "December 7: define a solver-neutral classical result contract on the existing three-load fixture: original decision/objective, physical feasibility, termination reason, work counters and timing scope. Pause catalog migration for missing witnesses; do not run quantum callbacks. December 5–6 rest.",
+  "next_task": "December 8: implement bounded standard-library enumeration and greedy adapters against docs/classical-result-contract-v1.md on the existing synthetic fixture; retain traces, provenance and failure controls. Caps: eight enumeration candidates, three greedy construction items and one final score; validation separately counted. No quantum callbacks; catalog migration paused for missing witnesses.",
   "simulated_deadlines": [
     "2027-02-26",
     "2027-06-25",
@@ -369,7 +370,7 @@
     "search_evaluations": 0,
     "pilot_baseline_reserved": false
   },
-  "latest_artifact": "docs/evidence-byte-resolver.md",
+  "latest_artifact": "docs/classical-result-contract-v1.md",
   "weekly_review": {
     "date": "2026-12-04",
     "path": "docs/evidence-byte-resolver.md",
@@ -394,5 +395,11 @@
     "scientific_claims_verified": 0,
     "catalog_migrations": 0,
     "status": "BYTE_IDENTITY_CHECKS_ONLY"
+  },
+  "classical_result_contract": {
+    "date": "2026-12-07",
+    "path": "docs/classical-result-contract-v1.md",
+    "status": "DESIGN_COMPLETE_ADAPTERS_AND_ACCEPTANCE_CHECKS_PLANNED_UNEXECUTED",
+    "new_solver_executions": 0
   }
 }
