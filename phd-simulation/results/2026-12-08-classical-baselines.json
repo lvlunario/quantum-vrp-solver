@@ -1,0 +1,1092 @@
+{
+  "status": "EXECUTED_BOUNDED_CLASSICAL_DEVELOPMENT_AUDIT",
+  "executed_at_utc": "2026-12-08T11:29:56.336328+00:00",
+  "command": "python src/verify_classical_baselines.py",
+  "python": "3.12.16",
+  "source_snapshot": "6d0c67520ea947192b3fdc636b8350e125dbc1ee",
+  "source_sha256": {
+    "src/classical_baselines.py": "17dd1ff1d6b80a8c8f239a6bdbd4a69e806f16beebe317cec0cd4dee600f86db",
+    "src/verify_classical_baselines.py": "da5710371a53d232f6a970b9185ad20c89855a751bb5b1bdb7ddf5260a9b2ded",
+    "docs/classical-result-contract-v1.md": "17cd9f5196ff8a038c328f820d6087861949a52d90ebe1757475efa520a5f45c"
+  },
+  "attempts": {
+    "exact": {
+      "schema_version": 1,
+      "run_id": "classical-development-2026-12-08",
+      "attempt_id": "exact",
+      "instance": {
+        "capacity": 5,
+        "coordinate_order": [
+          0,
+          1,
+          2
+        ],
+        "demands": [
+          2,
+          3,
+          4
+        ],
+        "id": "three-load-development-v1",
+        "priorities": [
+          3,
+          5,
+          6
+        ],
+        "provenance": "Synthetic fixed development fixture; no external data",
+        "sha256": "05060799f752f8debc98fea2c3197a9cac6196a1d510919ad036578d2bfd77d8"
+      },
+      "canonical_instance": "{\"capacity\":5,\"coordinate_order\":[0,1,2],\"demands\":[2,3,4],\"id\":\"three-load-development-v1\",\"priorities\":[3,5,6],\"provenance\":\"Synthetic fixed development fixture; no external data\"}",
+      "algorithm": {
+        "name": "enumeration",
+        "implementation_sha256": "17dd1ff1d6b80a8c8f239a6bdbd4a69e806f16beebe317cec0cd4dee600f86db",
+        "deterministic": true,
+        "seed": null,
+        "configuration": {
+          "cap": 8,
+          "fail_at": null,
+          "returned_control": null
+        }
+      },
+      "role": "TRUTH_REFERENCE",
+      "execution": "EXECUTED",
+      "termination": {
+        "status": "COMPLETED",
+        "reason": "algorithm exhausted its prescribed work",
+        "error": null
+      },
+      "candidate": {
+        "decision": [
+          1,
+          1,
+          0
+        ],
+        "load": 5,
+        "objective": 6,
+        "physical_feasible": true
+      },
+      "incumbent": {
+        "decision": [
+          1,
+          1,
+          0
+        ],
+        "load": 5,
+        "objective": 6,
+        "physical_feasible": true
+      },
+      "optimality": "EXHAUSTIVE_ORIGINAL_SPACE",
+      "certificate": {
+        "instance_sha256": "05060799f752f8debc98fea2c3197a9cac6196a1d510919ad036578d2bfd77d8",
+        "objective": 6,
+        "minimizers": [
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "rows_verified": 8
+      },
+      "certificate_reference": "#/attempts/exact/certificate",
+      "budget": {
+        "candidate_attempts": 8,
+        "construction_items": 0,
+        "enforcement": "before enumeration scoring; fixed bounded greedy loop; one control request"
+      },
+      "work": {
+        "attempted_candidates": 8,
+        "scored_candidates": 8,
+        "feasibility_checks": 8,
+        "construction_items": 0,
+        "validation_candidates": 1
+      },
+      "certificate_work": {
+        "rows_verified": 8
+      },
+      "timing": {
+        "clock": "time.perf_counter",
+        "solver_seconds": 5.050499999015301e-05,
+        "validation_seconds": 6.404600003406813e-05,
+        "total_seconds": 0.00017046599998593592,
+        "exclusions": [
+          "source hashing and final record assembly",
+          "serialization and output write"
+        ]
+      },
+      "provenance": {
+        "start_utc": "2026-12-08T11:29:56.334842+00:00",
+        "end_utc": "2026-12-08T11:29:56.335128+00:00",
+        "command": "python src/verify_classical_baselines.py",
+        "python": "3.12.16",
+        "dependencies": "Python standard library only",
+        "source_sha256": "17dd1ff1d6b80a8c8f239a6bdbd4a69e806f16beebe317cec0cd4dee600f86db",
+        "input_sha256": "05060799f752f8debc98fea2c3197a9cac6196a1d510919ad036578d2bfd77d8",
+        "trace_path": "#/attempts/exact/trace",
+        "trace_sha256": "675e5969c92a6639e86dbd4f0fd886a38baea43df26160aa7e9102e069ae3cc3"
+      },
+      "trace": {
+        "scores": [
+          {
+            "decision": [
+              0,
+              0,
+              0
+            ],
+            "load": 0,
+            "objective": 14,
+            "physical_feasible": true
+          },
+          {
+            "decision": [
+              1,
+              0,
+              0
+            ],
+            "load": 2,
+            "objective": 11,
+            "physical_feasible": true
+          },
+          {
+            "decision": [
+              0,
+              1,
+              0
+            ],
+            "load": 3,
+            "objective": 9,
+            "physical_feasible": true
+          },
+          {
+            "decision": [
+              1,
+              1,
+              0
+            ],
+            "load": 5,
+            "objective": 6,
+            "physical_feasible": true
+          },
+          {
+            "decision": [
+              0,
+              0,
+              1
+            ],
+            "load": 4,
+            "objective": 8,
+            "physical_feasible": true
+          },
+          {
+            "decision": [
+              1,
+              0,
+              1
+            ],
+            "load": 6,
+            "objective": 5,
+            "physical_feasible": false
+          },
+          {
+            "decision": [
+              0,
+              1,
+              1
+            ],
+            "load": 7,
+            "objective": 3,
+            "physical_feasible": false
+          },
+          {
+            "decision": [
+              1,
+              1,
+              1
+            ],
+            "load": 9,
+            "objective": 0,
+            "physical_feasible": false
+          }
+        ],
+        "construction": [],
+        "errors": []
+      }
+    },
+    "greedy": {
+      "schema_version": 1,
+      "run_id": "classical-development-2026-12-08",
+      "attempt_id": "greedy",
+      "instance": {
+        "capacity": 5,
+        "coordinate_order": [
+          0,
+          1,
+          2
+        ],
+        "demands": [
+          2,
+          3,
+          4
+        ],
+        "id": "three-load-development-v1",
+        "priorities": [
+          3,
+          5,
+          6
+        ],
+        "provenance": "Synthetic fixed development fixture; no external data",
+        "sha256": "05060799f752f8debc98fea2c3197a9cac6196a1d510919ad036578d2bfd77d8"
+      },
+      "canonical_instance": "{\"capacity\":5,\"coordinate_order\":[0,1,2],\"demands\":[2,3,4],\"id\":\"three-load-development-v1\",\"priorities\":[3,5,6],\"provenance\":\"Synthetic fixed development fixture; no external data\"}",
+      "algorithm": {
+        "name": "greedy",
+        "implementation_sha256": "17dd1ff1d6b80a8c8f239a6bdbd4a69e806f16beebe317cec0cd4dee600f86db",
+        "deterministic": true,
+        "seed": null,
+        "configuration": {
+          "cap": 1,
+          "fail_at": null,
+          "returned_control": null
+        }
+      },
+      "role": "DEVELOPMENT_BASELINE",
+      "execution": "EXECUTED",
+      "termination": {
+        "status": "COMPLETED",
+        "reason": "algorithm exhausted its prescribed work",
+        "error": null
+      },
+      "candidate": {
+        "decision": [
+          1,
+          1,
+          0
+        ],
+        "load": 5,
+        "objective": 6,
+        "physical_feasible": true
+      },
+      "incumbent": {
+        "decision": [
+          1,
+          1,
+          0
+        ],
+        "load": 5,
+        "objective": 6,
+        "physical_feasible": true
+      },
+      "optimality": "NOT_ESTABLISHED",
+      "certificate": null,
+      "certificate_reference": null,
+      "budget": {
+        "candidate_attempts": 1,
+        "construction_items": 3,
+        "enforcement": "before enumeration scoring; fixed bounded greedy loop; one control request"
+      },
+      "work": {
+        "attempted_candidates": 1,
+        "scored_candidates": 1,
+        "feasibility_checks": 4,
+        "construction_items": 3,
+        "validation_candidates": 1
+      },
+      "certificate_work": {
+        "rows_verified": 0
+      },
+      "timing": {
+        "clock": "time.perf_counter",
+        "solver_seconds": 4.467700000532204e-05,
+        "validation_seconds": 6.540000015320402e-06,
+        "total_seconds": 6.605999999464984e-05,
+        "exclusions": [
+          "source hashing and final record assembly",
+          "serialization and output write"
+        ]
+      },
+      "provenance": {
+        "start_utc": "2026-12-08T11:29:56.335310+00:00",
+        "end_utc": "2026-12-08T11:29:56.335423+00:00",
+        "command": "python src/verify_classical_baselines.py",
+        "python": "3.12.16",
+        "dependencies": "Python standard library only",
+        "source_sha256": "17dd1ff1d6b80a8c8f239a6bdbd4a69e806f16beebe317cec0cd4dee600f86db",
+        "input_sha256": "05060799f752f8debc98fea2c3197a9cac6196a1d510919ad036578d2bfd77d8",
+        "trace_path": "#/attempts/greedy/trace",
+        "trace_sha256": "87810887ede590efa45e352ed350d4fa4f14fd03e302f2ebfa0d60318ba0dc1f"
+      },
+      "trace": {
+        "scores": [
+          {
+            "decision": [
+              1,
+              1,
+              0
+            ],
+            "load": 5,
+            "objective": 6,
+            "physical_feasible": true
+          }
+        ],
+        "construction": [
+          {
+            "item": 1,
+            "load_before": 0,
+            "accepted": true
+          },
+          {
+            "item": 0,
+            "load_before": 3,
+            "accepted": true
+          },
+          {
+            "item": 2,
+            "load_before": 5,
+            "accepted": false
+          }
+        ],
+        "errors": []
+      }
+    },
+    "limited": {
+      "schema_version": 1,
+      "run_id": "classical-development-2026-12-08",
+      "attempt_id": "limited",
+      "instance": {
+        "capacity": 5,
+        "coordinate_order": [
+          0,
+          1,
+          2
+        ],
+        "demands": [
+          2,
+          3,
+          4
+        ],
+        "id": "three-load-development-v1",
+        "priorities": [
+          3,
+          5,
+          6
+        ],
+        "provenance": "Synthetic fixed development fixture; no external data",
+        "sha256": "05060799f752f8debc98fea2c3197a9cac6196a1d510919ad036578d2bfd77d8"
+      },
+      "canonical_instance": "{\"capacity\":5,\"coordinate_order\":[0,1,2],\"demands\":[2,3,4],\"id\":\"three-load-development-v1\",\"priorities\":[3,5,6],\"provenance\":\"Synthetic fixed development fixture; no external data\"}",
+      "algorithm": {
+        "name": "enumeration",
+        "implementation_sha256": "17dd1ff1d6b80a8c8f239a6bdbd4a69e806f16beebe317cec0cd4dee600f86db",
+        "deterministic": true,
+        "seed": null,
+        "configuration": {
+          "cap": 1,
+          "fail_at": null,
+          "returned_control": null
+        }
+      },
+      "role": "TRUTH_REFERENCE",
+      "execution": "EXECUTED",
+      "termination": {
+        "status": "WORK_LIMIT",
+        "reason": "candidate cap reached before complete coverage",
+        "error": null
+      },
+      "candidate": {
+        "decision": [
+          0,
+          0,
+          0
+        ],
+        "load": 0,
+        "objective": 14,
+        "physical_feasible": true
+      },
+      "incumbent": {
+        "decision": [
+          0,
+          0,
+          0
+        ],
+        "load": 0,
+        "objective": 14,
+        "physical_feasible": true
+      },
+      "optimality": "NOT_ESTABLISHED",
+      "certificate": null,
+      "certificate_reference": null,
+      "budget": {
+        "candidate_attempts": 1,
+        "construction_items": 0,
+        "enforcement": "before enumeration scoring; fixed bounded greedy loop; one control request"
+      },
+      "work": {
+        "attempted_candidates": 1,
+        "scored_candidates": 1,
+        "feasibility_checks": 1,
+        "construction_items": 0,
+        "validation_candidates": 1
+      },
+      "certificate_work": {
+        "rows_verified": 0
+      },
+      "timing": {
+        "clock": "time.perf_counter",
+        "solver_seconds": 7.131000018034683e-06,
+        "validation_seconds": 3.835999962120695e-06,
+        "total_seconds": 2.2333999993406906e-05,
+        "exclusions": [
+          "source hashing and final record assembly",
+          "serialization and output write"
+        ]
+      },
+      "provenance": {
+        "start_utc": "2026-12-08T11:29:56.335441+00:00",
+        "end_utc": "2026-12-08T11:29:56.335494+00:00",
+        "command": "python src/verify_classical_baselines.py",
+        "python": "3.12.16",
+        "dependencies": "Python standard library only",
+        "source_sha256": "17dd1ff1d6b80a8c8f239a6bdbd4a69e806f16beebe317cec0cd4dee600f86db",
+        "input_sha256": "05060799f752f8debc98fea2c3197a9cac6196a1d510919ad036578d2bfd77d8",
+        "trace_path": "#/attempts/limited/trace",
+        "trace_sha256": "92416f11f832fd84af94c233c0124a61b8f75603d61a81e5e37a779bca7dd2d0"
+      },
+      "trace": {
+        "scores": [
+          {
+            "decision": [
+              0,
+              0,
+              0
+            ],
+            "load": 0,
+            "objective": 14,
+            "physical_feasible": true
+          }
+        ],
+        "construction": [],
+        "errors": []
+      }
+    },
+    "failure": {
+      "schema_version": 1,
+      "run_id": "classical-development-2026-12-08",
+      "attempt_id": "failure",
+      "instance": {
+        "capacity": 5,
+        "coordinate_order": [
+          0,
+          1,
+          2
+        ],
+        "demands": [
+          2,
+          3,
+          4
+        ],
+        "id": "three-load-development-v1",
+        "priorities": [
+          3,
+          5,
+          6
+        ],
+        "provenance": "Synthetic fixed development fixture; no external data",
+        "sha256": "05060799f752f8debc98fea2c3197a9cac6196a1d510919ad036578d2bfd77d8"
+      },
+      "canonical_instance": "{\"capacity\":5,\"coordinate_order\":[0,1,2],\"demands\":[2,3,4],\"id\":\"three-load-development-v1\",\"priorities\":[3,5,6],\"provenance\":\"Synthetic fixed development fixture; no external data\"}",
+      "algorithm": {
+        "name": "enumeration",
+        "implementation_sha256": "17dd1ff1d6b80a8c8f239a6bdbd4a69e806f16beebe317cec0cd4dee600f86db",
+        "deterministic": true,
+        "seed": null,
+        "configuration": {
+          "cap": 8,
+          "fail_at": 2,
+          "returned_control": null
+        }
+      },
+      "role": "TRUTH_REFERENCE",
+      "execution": "EXECUTED",
+      "termination": {
+        "status": "ERROR",
+        "reason": "scoring failed; no retry",
+        "error": "injected scoring failure"
+      },
+      "candidate": null,
+      "incumbent": {
+        "decision": [
+          0,
+          0,
+          0
+        ],
+        "load": 0,
+        "objective": 14,
+        "physical_feasible": true
+      },
+      "optimality": "NOT_ESTABLISHED",
+      "certificate": null,
+      "certificate_reference": null,
+      "budget": {
+        "candidate_attempts": 8,
+        "construction_items": 0,
+        "enforcement": "before enumeration scoring; fixed bounded greedy loop; one control request"
+      },
+      "work": {
+        "attempted_candidates": 2,
+        "scored_candidates": 1,
+        "feasibility_checks": 1,
+        "construction_items": 0,
+        "validation_candidates": 1
+      },
+      "certificate_work": {
+        "rows_verified": 0
+      },
+      "timing": {
+        "clock": "time.perf_counter",
+        "solver_seconds": 6.039000027158181e-06,
+        "validation_seconds": 8.201999946777505e-06,
+        "total_seconds": 2.285399995116677e-05,
+        "exclusions": [
+          "source hashing and final record assembly",
+          "serialization and output write"
+        ]
+      },
+      "provenance": {
+        "start_utc": "2026-12-08T11:29:56.335506+00:00",
+        "end_utc": "2026-12-08T11:29:56.335556+00:00",
+        "command": "python src/verify_classical_baselines.py",
+        "python": "3.12.16",
+        "dependencies": "Python standard library only",
+        "source_sha256": "17dd1ff1d6b80a8c8f239a6bdbd4a69e806f16beebe317cec0cd4dee600f86db",
+        "input_sha256": "05060799f752f8debc98fea2c3197a9cac6196a1d510919ad036578d2bfd77d8",
+        "trace_path": "#/attempts/failure/trace",
+        "trace_sha256": "e4d7b3150d3762c6d029051468c05cfbae2daa3c6cf7e4c20b5f2ce7a33d2515"
+      },
+      "trace": {
+        "scores": [
+          {
+            "decision": [
+              0,
+              0,
+              0
+            ],
+            "load": 0,
+            "objective": 14,
+            "physical_feasible": true
+          }
+        ],
+        "construction": [],
+        "errors": [
+          {
+            "raw_decision": [
+              1,
+              0,
+              0
+            ],
+            "kind": "INJECTED_SCORING_FAILURE"
+          }
+        ]
+      }
+    },
+    "overloaded": {
+      "schema_version": 1,
+      "run_id": "classical-development-2026-12-08",
+      "attempt_id": "overloaded",
+      "instance": {
+        "capacity": 5,
+        "coordinate_order": [
+          0,
+          1,
+          2
+        ],
+        "demands": [
+          2,
+          3,
+          4
+        ],
+        "id": "three-load-development-v1",
+        "priorities": [
+          3,
+          5,
+          6
+        ],
+        "provenance": "Synthetic fixed development fixture; no external data",
+        "sha256": "05060799f752f8debc98fea2c3197a9cac6196a1d510919ad036578d2bfd77d8"
+      },
+      "canonical_instance": "{\"capacity\":5,\"coordinate_order\":[0,1,2],\"demands\":[2,3,4],\"id\":\"three-load-development-v1\",\"priorities\":[3,5,6],\"provenance\":\"Synthetic fixed development fixture; no external data\"}",
+      "algorithm": {
+        "name": "returned-control",
+        "implementation_sha256": "17dd1ff1d6b80a8c8f239a6bdbd4a69e806f16beebe317cec0cd4dee600f86db",
+        "deterministic": true,
+        "seed": null,
+        "configuration": {
+          "cap": 1,
+          "fail_at": null,
+          "returned_control": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "role": "DEVELOPMENT_BASELINE",
+      "execution": "EXECUTED",
+      "termination": {
+        "status": "COMPLETED",
+        "reason": "algorithm exhausted its prescribed work",
+        "error": null
+      },
+      "candidate": {
+        "decision": [
+          1,
+          1,
+          1
+        ],
+        "load": 9,
+        "objective": 0,
+        "physical_feasible": false
+      },
+      "incumbent": null,
+      "optimality": "NOT_ESTABLISHED",
+      "certificate": null,
+      "certificate_reference": null,
+      "budget": {
+        "candidate_attempts": 1,
+        "construction_items": 0,
+        "enforcement": "before enumeration scoring; fixed bounded greedy loop; one control request"
+      },
+      "work": {
+        "attempted_candidates": 1,
+        "scored_candidates": 1,
+        "feasibility_checks": 1,
+        "construction_items": 0,
+        "validation_candidates": 1
+      },
+      "certificate_work": {
+        "rows_verified": 0
+      },
+      "timing": {
+        "clock": "time.perf_counter",
+        "solver_seconds": 2.6839999804906256e-06,
+        "validation_seconds": 2.524000024095585e-06,
+        "total_seconds": 1.3310000042565662e-05,
+        "exclusions": [
+          "source hashing and final record assembly",
+          "serialization and output write"
+        ]
+      },
+      "provenance": {
+        "start_utc": "2026-12-08T11:29:56.335568+00:00",
+        "end_utc": "2026-12-08T11:29:56.335606+00:00",
+        "command": "python src/verify_classical_baselines.py",
+        "python": "3.12.16",
+        "dependencies": "Python standard library only",
+        "source_sha256": "17dd1ff1d6b80a8c8f239a6bdbd4a69e806f16beebe317cec0cd4dee600f86db",
+        "input_sha256": "05060799f752f8debc98fea2c3197a9cac6196a1d510919ad036578d2bfd77d8",
+        "trace_path": "#/attempts/overloaded/trace",
+        "trace_sha256": "3a89aaf306b8c265a0106aece3c13a7875442c4eeddc5480cfde26405d1d9b88"
+      },
+      "trace": {
+        "scores": [
+          {
+            "decision": [
+              1,
+              1,
+              1
+            ],
+            "load": 9,
+            "objective": 0,
+            "physical_feasible": false
+          }
+        ],
+        "construction": [],
+        "errors": []
+      }
+    },
+    "malformed": {
+      "schema_version": 1,
+      "run_id": "classical-development-2026-12-08",
+      "attempt_id": "malformed",
+      "instance": {
+        "capacity": 5,
+        "coordinate_order": [
+          0,
+          1,
+          2
+        ],
+        "demands": [
+          2,
+          3,
+          4
+        ],
+        "id": "three-load-development-v1",
+        "priorities": [
+          3,
+          5,
+          6
+        ],
+        "provenance": "Synthetic fixed development fixture; no external data",
+        "sha256": "05060799f752f8debc98fea2c3197a9cac6196a1d510919ad036578d2bfd77d8"
+      },
+      "canonical_instance": "{\"capacity\":5,\"coordinate_order\":[0,1,2],\"demands\":[2,3,4],\"id\":\"three-load-development-v1\",\"priorities\":[3,5,6],\"provenance\":\"Synthetic fixed development fixture; no external data\"}",
+      "algorithm": {
+        "name": "returned-control",
+        "implementation_sha256": "17dd1ff1d6b80a8c8f239a6bdbd4a69e806f16beebe317cec0cd4dee600f86db",
+        "deterministic": true,
+        "seed": null,
+        "configuration": {
+          "cap": 1,
+          "fail_at": null,
+          "returned_control": [
+            true,
+            0,
+            0
+          ]
+        }
+      },
+      "role": "DEVELOPMENT_BASELINE",
+      "execution": "EXECUTED",
+      "termination": {
+        "status": "ERROR",
+        "reason": "scoring failed; no retry",
+        "error": "decision must contain integer bits, excluding bool/float"
+      },
+      "candidate": null,
+      "incumbent": null,
+      "optimality": "NOT_ESTABLISHED",
+      "certificate": null,
+      "certificate_reference": null,
+      "budget": {
+        "candidate_attempts": 1,
+        "construction_items": 0,
+        "enforcement": "before enumeration scoring; fixed bounded greedy loop; one control request"
+      },
+      "work": {
+        "attempted_candidates": 1,
+        "scored_candidates": 0,
+        "feasibility_checks": 0,
+        "construction_items": 0,
+        "validation_candidates": 0
+      },
+      "certificate_work": {
+        "rows_verified": 0
+      },
+      "timing": {
+        "clock": "time.perf_counter",
+        "solver_seconds": 5.708999992748431e-06,
+        "validation_seconds": 7.310000000870787e-07,
+        "total_seconds": 1.551299999391631e-05,
+        "exclusions": [
+          "source hashing and final record assembly",
+          "serialization and output write"
+        ]
+      },
+      "provenance": {
+        "start_utc": "2026-12-08T11:29:56.335638+00:00",
+        "end_utc": "2026-12-08T11:29:56.335703+00:00",
+        "command": "python src/verify_classical_baselines.py",
+        "python": "3.12.16",
+        "dependencies": "Python standard library only",
+        "source_sha256": "17dd1ff1d6b80a8c8f239a6bdbd4a69e806f16beebe317cec0cd4dee600f86db",
+        "input_sha256": "05060799f752f8debc98fea2c3197a9cac6196a1d510919ad036578d2bfd77d8",
+        "trace_path": "#/attempts/malformed/trace",
+        "trace_sha256": "019896dc3572d998d2a67f62c0f845904422a4127a5942fefe31a2ee998f36a5"
+      },
+      "trace": {
+        "scores": [],
+        "construction": [],
+        "errors": [
+          {
+            "raw_decision": [
+              true,
+              0,
+              0
+            ],
+            "kind": "INVALID_DECISION",
+            "reason": "decision must contain integer bits, excluding bool/float"
+          }
+        ]
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "complete coverage and all minimizers",
+      "passed": true
+    },
+    {
+      "name": "greedy trace and no proof",
+      "passed": true
+    },
+    {
+      "name": "work limit does not become proof",
+      "passed": true
+    },
+    {
+      "name": "overload visible but no incumbent",
+      "passed": true
+    },
+    {
+      "name": "malformed output retained and rejected",
+      "passed": true
+    },
+    {
+      "name": "failed scoring consumes attempt and retains incumbent",
+      "passed": true
+    },
+    {
+      "name": "missing timing stays null and ineligible",
+      "passed": true
+    },
+    {
+      "name": "changed instance rejects truth comparison",
+      "passed": true
+    },
+    {
+      "name": "duplicate certificate row rejected",
+      "passed": true
+    },
+    {
+      "name": "contradictory certificate row rejected",
+      "passed": true
+    },
+    {
+      "name": "float bit rejected",
+      "passed": true
+    },
+    {
+      "name": "boolean bit rejected",
+      "passed": true
+    },
+    {
+      "name": "collision refused before callback",
+      "passed": true
+    }
+  ],
+  "aggregate_work": {
+    "attempted_candidates": 14,
+    "scored_candidates": 12,
+    "feasibility_checks": 15,
+    "construction_items": 3,
+    "validation_candidates": 5
+  },
+  "certificate_rows_verified": 8,
+  "synthetic_controls": {
+    "missing_timing": {
+      "clock": "time.perf_counter",
+      "solver_seconds": null,
+      "validation_seconds": 6.540000015320402e-06,
+      "total_seconds": 6.605999999464984e-05,
+      "exclusions": [
+        "source hashing and final record assembly",
+        "serialization and output write"
+      ],
+      "missing_reason": "Synthetic missing-measurement control"
+    },
+    "wrong_instance_certificate": {
+      "instance_sha256": "610a0c7a26b48a986dda22b4ca0d67c6a7e8f9b6985396e8aa289da67a1df240",
+      "objective": 6,
+      "minimizers": [
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "rows_verified": 8
+    },
+    "duplicate_rows": [
+      {
+        "decision": [
+          0,
+          0,
+          0
+        ],
+        "load": 0,
+        "objective": 14,
+        "physical_feasible": true
+      },
+      {
+        "decision": [
+          1,
+          0,
+          0
+        ],
+        "load": 2,
+        "objective": 11,
+        "physical_feasible": true
+      },
+      {
+        "decision": [
+          0,
+          1,
+          0
+        ],
+        "load": 3,
+        "objective": 9,
+        "physical_feasible": true
+      },
+      {
+        "decision": [
+          1,
+          1,
+          0
+        ],
+        "load": 5,
+        "objective": 6,
+        "physical_feasible": true
+      },
+      {
+        "decision": [
+          0,
+          0,
+          1
+        ],
+        "load": 4,
+        "objective": 8,
+        "physical_feasible": true
+      },
+      {
+        "decision": [
+          1,
+          0,
+          1
+        ],
+        "load": 6,
+        "objective": 5,
+        "physical_feasible": false
+      },
+      {
+        "decision": [
+          0,
+          1,
+          1
+        ],
+        "load": 7,
+        "objective": 3,
+        "physical_feasible": false
+      },
+      {
+        "decision": [
+          0,
+          0,
+          0
+        ],
+        "load": 0,
+        "objective": 14,
+        "physical_feasible": true
+      }
+    ],
+    "contradictory_rows": [
+      {
+        "decision": [
+          0,
+          0,
+          0
+        ],
+        "load": 0,
+        "objective": 0,
+        "physical_feasible": true
+      },
+      {
+        "decision": [
+          1,
+          0,
+          0
+        ],
+        "load": 2,
+        "objective": 11,
+        "physical_feasible": true
+      },
+      {
+        "decision": [
+          0,
+          1,
+          0
+        ],
+        "load": 3,
+        "objective": 9,
+        "physical_feasible": true
+      },
+      {
+        "decision": [
+          1,
+          1,
+          0
+        ],
+        "load": 5,
+        "objective": 6,
+        "physical_feasible": true
+      },
+      {
+        "decision": [
+          0,
+          0,
+          1
+        ],
+        "load": 4,
+        "objective": 8,
+        "physical_feasible": true
+      },
+      {
+        "decision": [
+          1,
+          0,
+          1
+        ],
+        "load": 6,
+        "objective": 5,
+        "physical_feasible": false
+      },
+      {
+        "decision": [
+          0,
+          1,
+          1
+        ],
+        "load": 7,
+        "objective": 3,
+        "physical_feasible": false
+      },
+      {
+        "decision": [
+          1,
+          1,
+          1
+        ],
+        "load": 9,
+        "objective": 0,
+        "physical_feasible": false
+      }
+    ],
+    "malformed_bit_inputs": [
+      [
+        0.0,
+        0,
+        0
+      ],
+      [
+        false,
+        0,
+        0
+      ]
+    ],
+    "collision_callback_calls": []
+  },
+  "comparison": {
+    "greedy_original_objective_gap": 0,
+    "timing_ranking": "NOT_PERMITTED"
+  },
+  "limitations": [
+    "One synthetic development fixture; no holdout or general greedy guarantee",
+    "Controls are development faults, not M01-M12 executions",
+    "No TIME_LIMIT implementation or full external-result schema validator yet",
+    "No crash recovery, hostile-file protection or distributed budget enforcement",
+    "Direct score and certificate rejection controls are separate from adapter work counters"
+  ],
+  "quantum_resources": {
+    "statevectors": 0,
+    "search_evaluations": 0,
+    "shots": 0,
+    "hardware_jobs": 0
+  }
+}

@@ -1,3 +1,6 @@
+## December 8 bounded classical adapters
+Executed fixed-fixture enumeration, greedy and four development controls; all 13 checks passed. Both complete algorithms return [1,1,0], load 5, original cost 6; only enumeration has an exhaustive certificate. Retained partial incumbents after WORK_LIMIT/ERROR, overload/malformed witnesses, missing-timing and changed-reference controls, and output collision refusal. Aggregate adapter work: 14 attempts, 12 scores, 15 capacity checks, 3 construction items, 5 post-run validations; 8 certificate rows separately verified. No quantum execution. Full schema import validation and TIME_LIMIT remain planned. Older feasibility helper admits float bits by equality; next tighten and regress that boundary without changing historical outputs. See docs/classical-baseline-adapters.md and results/2026-12-08-classical-baselines.json.
+
 ## December 7 classical result contract
 Defined original-space candidate/incumbent scoring, separate termination and optimality status, exhaustive-certificate requirements, named work counters and timing scopes. Eight acceptance scenarios and a bounded enumeration/greedy implementation handoff are PLANNED/UNEXECUTED. No new tests or numerical experiments ran. Catalog migration remains paused for missing witnesses; quantum pilot remains blocked. See docs/classical-result-contract-v1.md. Next: December 8 bounded classical adapters and retained failure controls.
 
@@ -74,7 +77,7 @@ Direct full-text extraction completed for the original Quito ICST study, the Qui
 | R05 | Read original QAOA paper beyond abstract | Done (foundational source only) | docs/qaoa-reading-notes.md; equation-grounded conventions and limitations |
 | R06 | Literature map of quantum testing | In progress | Direct full-text extraction for Quito and QDiff plus a frozen 12-mutant prospective routing table; docs/quantum-testing-literature-map.md and docs/oracle-assumptions-and-mutant-plan.md. Citation chaining and novelty comparison remain open. |
 | R07 | Fault catalog and metamorphic tests | Protocol frozen; execution planned | docs/oracle-assumptions-and-mutant-plan.md and docs/mutation-pilot-protocol-v1.md; all 12 mutants remain UNEXECUTED |
-| R08 | Benchmark protocol and classical solvers | Interface design in progress | docs/classical-result-contract-v1.md; adapters, fair budget and held-out instance plan remain planned |
+| R08 | Benchmark protocol and classical solvers | Fixed-fixture adapters executed; broader benchmarking open | docs/classical-baseline-adapters.md; 13 checks pass; full imported-result validation, fair budgets and held-out instances remain planned |
 | R09 | Paper A complete educational draft | In progress | v0.6 adds physical-property derivations and scoped evidence synthesis; historical search-status contradictions corrected; broader review still open |
 | R10 | First-year review | Planned | Report, slides and year-two decision |
 

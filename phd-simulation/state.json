@@ -4,7 +4,7 @@
   "end_date": "2027-09-21",
   "simulation_timezone": "Europe/Oslo",
   "delivery_timezone": "Asia/Manila",
-  "last_completed_date": "2026-12-07",
+  "last_completed_date": "2026-12-08",
   "completed_dates": [
     "2026-09-22",
     "2026-09-23",
@@ -42,10 +42,11 @@
     "2026-11-27",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "phase": "onboarding and independent verification",
-  "next_task": "December 8: implement bounded standard-library enumeration and greedy adapters against docs/classical-result-contract-v1.md on the existing synthetic fixture; retain traces, provenance and failure controls. Caps: eight enumeration candidates, three greedy construction items and one final score; validation separately counted. No quantum callbacks; catalog migration paused for missing witnesses.",
+  "next_task": "December 9: tighten integer-bit validation in the historical independent-feasibility helper and run bounded regressions preserving its previous evidence. Then specify a read-only verifier for retained classical outputs; no rerun of classical adapters required. Full imported-result validation and TIME_LIMIT support remain planned; catalog migration paused; no quantum callbacks.",
   "simulated_deadlines": [
     "2027-02-26",
     "2027-06-25",
@@ -71,7 +72,7 @@
   ],
   "catchup_created_date": "2026-09-27",
   "catchup_reason": "Explicit user request to run the entire missed workweek; all new execution occurred on September 27.",
-  "latest_evidence": "results/2026-12-04-evidence-byte-resolver.json",
+  "latest_evidence": "results/2026-12-08-classical-baselines.json",
   "publication_recovered_dates": [
     "2026-09-30"
   ],
@@ -370,7 +371,7 @@
     "search_evaluations": 0,
     "pilot_baseline_reserved": false
   },
-  "latest_artifact": "docs/classical-result-contract-v1.md",
+  "latest_artifact": "docs/classical-baseline-adapters.md",
   "weekly_review": {
     "date": "2026-12-04",
     "path": "docs/evidence-byte-resolver.md",
@@ -399,7 +400,28 @@
   "classical_result_contract": {
     "date": "2026-12-07",
     "path": "docs/classical-result-contract-v1.md",
-    "status": "DESIGN_COMPLETE_ADAPTERS_AND_ACCEPTANCE_CHECKS_PLANNED_UNEXECUTED",
+    "status": "FIXED_FIXTURE_ADAPTERS_EXECUTED_FULL_VALIDATOR_AND_TIME_LIMIT_PLANNED",
     "new_solver_executions": 0
+  },
+  "classical_baseline_adapters": {
+    "date": "2026-12-08",
+    "status": "EXECUTED_FIXED_FIXTURE_DEVELOPMENT_AUDIT_PARTIAL_CONTRACT_IMPLEMENTATION",
+    "implementation": "src/classical_baselines.py",
+    "verification": "src/verify_classical_baselines.py",
+    "result": "results/2026-12-08-classical-baselines.json",
+    "checks_passed": 13,
+    "adapter_attempts": 6,
+    "attempted_candidates": 14,
+    "scored_candidates": 12,
+    "feasibility_checks": 15,
+    "construction_items": 3,
+    "validation_candidates": 5,
+    "certificate_rows_verified": 8,
+    "quantum_executions": 0,
+    "limitations": [
+      "No full imported-result schema validator",
+      "No TIME_LIMIT implementation",
+      "One synthetic development fixture; no holdout or performance ranking"
+    ]
   }
 }
